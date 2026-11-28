@@ -1,4 +1,4 @@
-# Reproducing version 1.2.0
+# Reproducing version 1.2.1
 
 ## Manuscript
 

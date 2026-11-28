@@ -23,6 +23,15 @@ division rings need not exist; the new result concerns G itself. The note also s
 group and a torsion-free hyperbolic group that again has no Linnell division ring in characteristic q, shows that G
 is not bi-orderable, and records what the argument says about hyperlinearity.
 
+## Version 1.2.1
+
+November 2026. A preprint; it has not been peer reviewed.
+
+A bibliography correction; no mathematical change. The entry for the authors' companion paper on Kaplansky's
+conjectures now lists its authors in that paper's order, N. Mghirbi and S. Douglas (version 1.2.0 had S. Douglas
+and N. Mghirbi), and adds its arXiv identifier, arXiv:2611.04599. The mathematical statements, equations, section
+numbers and the Lean core of version 1.2.0 are unchanged.
+
 ## Version 1.2.0
 
 November 2026. A preprint; it has not been peer reviewed.
@@ -40,7 +49,7 @@ are unchanged.
   `python paper/build.py` and an existing LaTeX installation.
 - [Lean core](lean/README.md): what is checked, trust base and build commands.
 - [Reproduction](REPRODUCE.md): requirements and commands.
-- [Release notes](RELEASE-NOTES-v1.2.0.md), [rights](RIGHTS.md) and [notice](NOTICE).
+- Release notes ([1.2.1](RELEASE-NOTES-v1.2.1.md), [1.2.0](RELEASE-NOTES-v1.2.0.md)), [rights](RIGHTS.md) and [notice](NOTICE).
 
 The previous Lean 4.34.1 package and its 6 October 2026 rebuild evidence remain in the
 [version 1.1.0 archive](https://doi.org/10.5281/zenodo.23374284); they are not shipped again.
